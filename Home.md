@@ -14,6 +14,14 @@ After the call is made the data is populated into a staggered grid view that kee
 
 Once the user clicks on the Hotel/Activity they want they get a detailed description of the place. Note that since this in this screenshot was from an earlier build it’s missing the option to book a reservation with the clients. The images a presented on a horizontal image scroller. Using the location geographic codes from the webservice I can populate them into a call to the googlemaps app and see the location of any Hotel/Activity. Pressing the “Call Us Now” will ring the business, sending an Email will open your email app and give you the option to either use a generic template or full in the text manually. The other 3 others don’t really need explaining and they are just URL’s
 
+![](http://i.imgur.com/5LcN8zl.png)
+
+Other options included in the Application are the “About page” which has a description of the company and an option to send them feedback. The “Get Listed” option I will talk about below. And “Terms of Use” just a standard Terms and condition page with a wall of text.
+
+![](http://i.imgur.com/ifIz03d.png)
+
+Because the webservice didn’t belong to the company if a business wanted to be added to the app a “Get Listed” option was added. The business would full in the mandatory fields and hit register. This would send a notification to NZ tourplanner and from there they could talk with the webservice hosts about getting this business added.
+
 
 
 
@@ -30,8 +38,6 @@ Once the user clicks on the Hotel/Activity they want they get a detailed descrip
  
  
  
-
-
 
 
 
